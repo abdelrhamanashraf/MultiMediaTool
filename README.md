@@ -35,18 +35,3 @@ A simple, menu-driven batch frontend for FFmpeg that helps you compress videos, 
    - Slice: enter `HH:MM:SS` times (e.g., `00:01:23`).
    - GIF: enter start `HH:MM:SS` and duration in seconds (e.g., `3`).
 
----
-
-## Notes & tips ⚠️
-- Time inputs for slice/GIF must be `HH:MM:SS`.
-- GIF size is set to 500px width and 15 FPS by default—edit the script if you need different values.
-- If no supported video files are present, the script reports this and returns to the menu.
-
----
-
-## Fixes ✏️
-- **Bug fixed:** The script's `Compress FIRST Video` flow used an incorrect filename expression (`%~nfirstFile%`), which could create incorrect output names. This has been patched to correctly generate the output filename (e.g., `<originalName>_compressed.mp4`).
-
----
-
-If you want, I can also add a short troubleshooting section or sample command-line examples for advanced usage—tell me which you'd prefer. 🔧
